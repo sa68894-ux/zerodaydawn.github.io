@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Zero Day Dawn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="navbar">
+      <div class="nav-brand">Zero Day Dawn</div>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+      </ul>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="contact-hero.png" alt="Contact Background" class="hero-bg">
+        <div class="hero-content">
+          <h1>Get in Touch</h1>
+          <p>Have questions or ideas? Connect with the Zero Day Dawn team today!</p>
+        </div>
+      </section>
+
+      <section class="about-section">
+        <h2>Contact Us</h2>
+        <p>We’re always looking to collaborate with gamers, developers, and creators who share our passion for immersive worlds and cutting-edge experiences. Drop us a message below!</p>
+
+        <form class="contact-form" action="#" method="post" style="max-width:600px;margin:2rem auto;text-align:left;">
+          <label for="name" style="color:#ff0000;">Name:</label>
+          <input type="text" id="name" name="name" required style="width:100%;padding:10px;margin:10px 0;border:none;border-radius:5px;background:#1a1a1a;color:#fff;">
+
+          <label for="email" style="color:#ff0000;">Email:</label>
+          <input type="email" id="email" name="email" required style="width:100%;padding:10px;margin:10px 0;border:none;border-radius:5px;background:#1a1a1a;color:#fff;">
+
+          <label for="message" style="color:#ff0000;">Message:</label>
+          <textarea id="message" name="message" rows="5" required style="width:100%;padding:10px;margin:10px 0;border:none;border-radius:5px;background:#1a1a1a;color:#fff;"></textarea>
+
+          <button type="submit" class="cta" style="display:block;margin:auto;">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      © 2025 Zero Day Dawn | Reach out and level up with us
+    </footer>
+  </div>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.querySelector('.nav-menu');
+    toggle.addEventListener('click', () => menu.classList.toggle('open'));
+  </script>
+</body>
+</html>

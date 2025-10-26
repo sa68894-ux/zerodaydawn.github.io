@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zero Day Dawn - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="page-wrapper">
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="nav-brand">Zero Day Dawn</div>
+      <button class="nav-toggle" aria-controls="nav-menu" aria-expanded="false">☰</button>
+      <ul class="nav-menu" id="nav-menu">
+     <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="overlay">
+        <img src="hero.png" alt="Gaming Hero Image" class="hero-bg">
+      </div>
+      <div class="hero-content">
+        <h1>Welcome to Zero Day Dawn</h1>
+        <p>Your source for gaming news, reviews, and adventures.</p>
+        <a href="about.html" class="cta">Learn More</a>
+      </div>
+    </section>
+
+    <section class="cards">
+      <a href="about.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <img src="about.png" alt="About Page Image">
+          <div class="card-content">
+            <h3>About</h3>
+            <p>Learn about our mission and passion for gaming culture.</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="gallery.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <img src="gallery.png" alt="Gallery Page Image">
+          <div class="card-content">
+            <h3>Gallery</h3>
+            <p>Explore our collection of gaming screenshots and fan art.</p>
+          </div>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Zero Day Dawn. All rights reserved.</p>
+  </footer>
+</div>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', !expanded);
+    menu.classList.toggle('open');
+  });
+</script>
+</body>
+</html>

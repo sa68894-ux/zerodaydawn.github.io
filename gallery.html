@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery - Zero Day Dawn</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="page-wrapper">
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="nav-brand">Zero Day Dawn</div>
+      <button class="nav-toggle" aria-controls="nav-menu" aria-expanded="false">☰</button>
+      <ul class="nav-menu" id="nav-menu">
+   <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html"class="active">Gallery</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="overlay">
+        <img src="gallery-hero.png" alt="Gallery Hero Image" class="hero-bg">
+      </div>
+      <div class="hero-content">
+        <h1>Game Gallery</h1>
+        <p>Explore our world of gaming visuals and screenshots.</p>
+      </div>
+    </section>
+
+    <section class="gallery-grid">
+      <div class="grid">
+        <img src="image1.png" alt="GTA 6 gameplay">
+        <img src="image2.png" alt="Red Dead Redemption view">
+        <img src="image3.png" alt="Call of Duty battle scene">
+        <img src="image4.png" alt="Forza Horizon racing">
+        <img src="image5.png" alt="Open world environment">
+        <img src="image6.png" alt="Character close-up">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Zero Day Dawn. All rights reserved.</p>
+  </footer>
+</div>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', !expanded);
+    menu.classList.toggle('open');
+  });
+</script>
+</body>
+</html>

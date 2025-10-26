@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Zero Day Dawn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="navbar">
+      <div class="nav-brand">Zero Day Dawn</div>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-menu">
+         <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="projects.html"class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+
+      </ul>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="project-hero.png" alt="Projects Background" class="hero-bg">
+        <div class="hero-content">
+          <h1>Our Game Projects</h1>
+          <p>Explore our latest and most ambitious creations powered by imagination, innovation, and high-octane gameplay.</p>
+        </div>
+      </section>
+
+      <section class="cards">
+        <div class="card">
+          <img src="project1.png" alt="Project 1">
+          <div class="card-content">
+            <h3>Cyber Pulse</h3>
+            <p>A neon-drenched action RPG set in a sprawling cyber city full of secrets and rival factions.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="project2.png" alt="Project 2">
+          <div class="card-content">
+            <h3>Steel Horizon</h3>
+            <p>High-speed vehicular combat across open-world wastelands — where chaos meets adrenaline.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="project3.png" alt="Project 3">
+          <div class="card-content">
+            <h3>Neon Warfare</h3>
+            <p>Multiplayer first-person shooter built for precision, style, and next-gen competition.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="project4.png" alt="Project 4">
+          <div class="card-content">
+            <h3>Urban Outlaws</h3>
+            <p>Open-world adventure blending street culture, stealth missions, and dynamic city life.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      © 2025 Zero Day Dawn | Designed for the future of gaming
+    </footer>
+  </div>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.querySelector('.nav-menu');
+    toggle.addEventListener('click', () => menu.classList.toggle('open'));
+  </script>
+</body>
+</html>

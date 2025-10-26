@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sitemap | Zero Day Dawn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="nav-brand">Zero Day Dawn</div>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="sitemap.html" class="active">Sitemap</a></li>
+      </ul>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <section class="hero">
+        <img src="sitemap-hero.png" alt="Sitemap Background" class="hero-bg">
+        <div class="hero-content">
+          <h1>Website Sitemap</h1>
+          <p>Navigate through every corner of Zero Day Dawn with ease.</p>
+        </div>
+      </section>
+
+      <section class="about-section">
+        <h2>Explore Our Site</h2>
+        <p>This sitemap helps you find every page and section of our gaming universe quickly.</p>
+
+        <div class="cards" style="flex-direction:column;align-items:center;">
+          <div class="card" style="width:90%;max-width:600px;">
+            <div class="card-content" style="text-align:left;">
+              <h3>Main Pages</h3>
+              <ul style="list-style:none;padding-left:0;line-height:2;font-size:1.1rem;">
+                <li><a href="index.html" style="color:#00ff9d;text-decoration:none;">🏠 Home</a></li>
+                <li><a href="about.html" style="color:#00ff9d;text-decoration:none;">👤 About</a></li>
+                <li><a href="games.html" style="color:#00ff9d;text-decoration:none;">🎮 Games</a></li>
+                <li><a href="projects.html" style="color:#00ff9d;text-decoration:none;">🧩 Projects</a></li>
+                <li><a href="contact.html" style="color:#00ff9d;text-decoration:none;">📩 Contact</a></li>
+                <li><a href="sitemap.html" style="color:#00ff9d;text-decoration:none;">🗺️ Sitemap</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card" style="width:90%;max-width:600px;">
+            <div class="card-content" style="text-align:left;">
+              <h3>Sections Within Pages</h3>
+              <ul style="list-style:none;padding-left:0;line-height:2;font-size:1.1rem;">
+                <li><a href="index.html#hero" style="color:#00ff9d;text-decoration:none;">• Home – Hero Section</a></li>
+                <li><a href="index.html#featured" style="color:#00ff9d;text-decoration:none;">• Home – Featured Games</a></li>
+                <li><a href="about.html#team" style="color:#00ff9d;text-decoration:none;">• About – Our Team</a></li>
+                <li><a href="games.html#gallery" style="color:#00ff9d;text-decoration:none;">• Games – Gallery</a></li>
+                <li><a href="projects.html#projects" style="color:#00ff9d;text-decoration:none;">• Projects – Game List</a></li>
+                <li><a href="contact.html#contactForm" style="color:#00ff9d;text-decoration:none;">• Contact – Message Form</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      © 2025 Zero Day Dawn | Map your way through the gaming revolution
+    </footer>
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.querySelector('.nav-menu');
+    toggle.addEventListener('click', () => menu.classList.toggle('open'));
+  </script>
+</body>
+</html>
